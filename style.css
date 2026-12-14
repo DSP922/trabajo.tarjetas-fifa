@@ -18,11 +18,15 @@ nav {
     padding: 15px;
 }
 .galeria {
-    display: flex;
-    justify-content: center;
+    text-align: center;
     margin: 30px;
 }
+
+.galeria a {
+    display: inline-block;
+    margin: 15px;
+}
+
 .galeria img {
     width: 200px;
-    margin: 15px;
 }
