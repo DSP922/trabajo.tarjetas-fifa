@@ -10,3 +10,12 @@ header {
     padding: 25px;
     border-bottom: 3px solid #b89b38;
 }
+
+h1 {
+    color: #d4b44c;
+}
+
+nav {
+    background-color: #252525;
+    padding: 15px;
+}
