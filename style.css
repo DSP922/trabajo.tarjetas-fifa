@@ -1,16 +1,17 @@
-body {
+body { 
     background-color: #151515;
     color: white;
     font-family: Arial;
     margin: 0;
     text-align: center;
 }
-header {
+header { 
     background-color: #080808;
     padding: 25px;
     border-bottom: 3px solid #b89b38;
 }
-h1 {
+h1 { 
+    text-color: #d4b44c;
     color: #d4b44c;
 }
 nav {
@@ -58,4 +59,9 @@ footer {
     background-color: #080808;
     padding: 20px;
     margin-top: 40px;
+}
+@media (max-width: 600px) {
+    .galeria img {
+        width: 130px;
+    }
 }
