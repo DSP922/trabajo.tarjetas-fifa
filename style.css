@@ -26,7 +26,36 @@ nav {
     display: inline-block;
     margin: 15px;
 }
-
 .galeria img {
     width: 200px;
+}
+.jugador {
+    display: flex;
+    justify-content: center;
+    background-color: #202020;
+    border: 2px solid #b89b38;
+    margin: 40px;
+    padding: 30px;
+}
+.jugador img {
+    width: 300px;
+}
+.informacio {
+    text-align: left;
+    margin-left: 50px;
+}
+table {
+    width: 300px;
+}
+td {
+    border: 1px solid #555555;
+    padding: 10px;
+}
+a {
+    color: #d4b44c;
+}
+footer {
+    background-color: #080808;
+    padding: 20px;
+    margin-top: 40px;
 }
